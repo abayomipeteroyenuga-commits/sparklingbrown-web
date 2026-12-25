@@ -1,1 +1,73 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admissions | Sparkling Brown School</title><link rel="icon" href="/assets/crest.webp"><link rel="stylesheet" href="/assets/site.css"></head><body><div class="top"><span>✦ Sparkling Brown School</span><span>Exposing the Powerful Treasure in Every Child</span></div><header class="header"><nav class="nav"><a class="brand" href="/"><img src="/assets/crest.webp" alt="Official school crest"><span>Sparkling Brown School<small>EXPOSING THE POWERFUL TREASURE IN EVERY CHILD</small></span></a><div class="links" id="links"><a href="/">Home</a><a href="/about/">About Us</a><a href="/academics/">Academics</a><a class="active" href="/admissions/">Admissions</a><a href="/gallery/">Gallery</a><a href="/news/">News & Events</a><a href="/contact/">Contact</a></div><a class="btn" href="/admissions/">Enquire Now</a><button class="hamb" onclick="document.getElementById('links').classList.toggle('open')" aria-label="Menu">☰</button></nav></header><main><section class="page-hero"><div class="wrap"><div class="eyebrow">Join our community</div><h1>Admissions</h1><p class="lead">We welcome enquiries from families seeking a supportive Nursery and Primary learning environment.</p></div></section><section class="section"><div class="wrap split"><div><h2>Start an Enquiry</h2><ol><li>Contact the school using the approved phone numbers.</li><li>Ask about available places and class placement.</li><li>Arrange a school visit.</li><li>Follow the school's registration guidance.</li></ol><p>Please contact the school for current fees and admission requirements.</p></div><div class="contact-panel"><h3>School Contact</h3><p>7 Oladogba Street, Ikosi, Ketu, Lagos.</p><a class="contact-number" href="tel:+2348033704087">0803 370 4087</a><a class="contact-number" href="tel:+2347082207103">0708 220 7103</a></div></div></section></main><footer class="footer"><div class="wrap"><p>© 2026 Sparkling Brown School. Powered by ETHAN DIGITALS.</p></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Apply to Sparkling Brown School. Send an admission enquiry directly to our admissions team on WhatsApp.">
+<title>Admissions | Sparkling Brown School</title>
+<link rel="icon" href="/assets/crest.webp"><link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="top"><span>✦ Sparkling Brown School</span><span>Exposing the Powerful Treasure in Every Child</span></div>
+<header class="header"><nav class="nav">
+<a class="brand" href="/"><img src="/assets/crest.webp" alt="Official school crest"><span>Sparkling Brown School<small>EXPOSING THE POWERFUL TREASURE IN EVERY CHILD</small></span></a>
+<div class="links" id="links"><a href="/">Home</a><a href="/about/">About Us</a><a href="/academics/">Academics</a><a class="active" href="/admissions/">Admissions</a><a href="/gallery/">Gallery</a><a href="/news/">News & Events</a><a href="/contact/">Contact</a></div>
+<a class="btn" href="#admission-form">Apply Now</a><button class="hamb" onclick="document.getElementById('links').classList.toggle('open')" aria-label="Menu">☰</button>
+</nav></header>
+<main>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Join our community</div><h1>Admissions</h1><p class="lead">Take the first step towards your child's learning journey. Complete the enquiry form and continue to WhatsApp to send it directly to our admissions team.</p></div></section>
+<section class="section"><div class="wrap admission-layout">
+<div><div class="eyebrow">How it works</div><h2>Start an Admission Enquiry</h2>
+<ol class="steps"><li>Complete the enquiry form with your child's details.</li><li>Review your information and select “Continue to WhatsApp”.</li><li>WhatsApp will open with your completed enquiry ready to send.</li><li>Our admissions team will respond and guide you on availability, fees and next steps.</li></ol>
+<p class="notice">Submitting this enquiry does not automatically confirm admission or reserve a place. The school will contact you with the next steps.</p>
+<div class="contact-panel"><h3>Need help?</h3><p>Call our admissions team:</p><a class="contact-number" href="tel:+2348033704087">0803 370 4087</a><a class="contact-number" href="tel:+2347082207103">0708 220 7103</a></div>
+</div>
+<div class="form-panel" id="admission-form"><h2>Admission Enquiry Form</h2><p class="form-intro">Fields marked * are required.</p>
+<form id="admissionEnquiry">
+<div class="form-grid">
+<label>Parent / Guardian Full Name *<input name="parent" autocomplete="name" required maxlength="100" placeholder="Enter your full name"></label>
+<label>Phone Number *<input name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="e.g. 08012345678"></label>
+<label>Email Address<input name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com"></label>
+<label>Child's Full Name *<input name="child" required maxlength="100" placeholder="Enter child's full name"></label>
+<label>Child's Date of Birth<input name="dob" type="date"></label>
+<label>Class Applying For *<select name="class" required><option value="">Select a class</option><optgroup label="Nursery"><option>Creche</option><option>Pre-Nursery</option><option>Nursery 1</option><option>Nursery 2</option></optgroup><optgroup label="Primary"><option>Primary 1</option><option>Primary 2</option><option>Primary 3</option><option>Primary 4</option><option>Primary 5</option><option>Primary 6</option></optgroup></select></label>
+<label>Previous School (if any)<input name="previous" maxlength="120" placeholder="Name of previous school"></label>
+<label>Preferred Start Term<select name="term"><option value="">Select a term</option><option>First Term</option><option>Second Term</option><option>Third Term</option><option>To be discussed</option></select></label>
+<label class="full">Additional Information<textarea name="message" rows="4" maxlength="1000" placeholder="Share any questions or information that may help us assist you."></textarea></label>
+</div>
+<label class="consent"><input type="checkbox" name="consent" required> I confirm that the information provided is accurate and agree to send these details to Sparkling Brown School via WhatsApp for admission enquiry purposes.</label>
+<button class="btn whatsapp-btn" type="submit">Continue to WhatsApp <span aria-hidden="true">→</span></button>
+<p class="privacy-note">Your form details are not saved on this website. Selecting the button opens WhatsApp with a pre-filled message; you must press Send in WhatsApp to submit your enquiry.</p>
+<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+</form></div>
+</div></section>
+<section class="section alt" id="faqs"><div class="wrap"><div class="eyebrow">Helpful information</div><h2>Frequently Asked Questions</h2><p class="lead">Find quick answers to common questions about admission at Sparkling Brown School.</p>
+<div class="faq-list">
+<details><summary>How do I apply for admission?</summary><p>Complete the admission enquiry form on this page and continue to WhatsApp. Our admissions team will guide you through the application process.</p></details>
+<details><summary>Which classes are available?</summary><p>The enquiry form includes Creche, Pre-Nursery, Nursery and Primary class options. Please contact the school to confirm current availability for your preferred class.</p></details>
+<details><summary>What documents are required?</summary><p>Our admissions team will provide the current document checklist and explain when to submit each item.</p></details>
+<details><summary>How much are the school fees?</summary><p>Fees depend on the class and applicable school arrangements. Please contact the school directly for the current fee schedule.</p></details>
+<details><summary>Can I visit the school before applying?</summary><p>Yes. Contact the school to arrange a visit and confirm a convenient time.</p></details>
+<details><summary>Does completing this form guarantee a place?</summary><p>No. This is an enquiry, not an admission confirmation or reservation. Placement is subject to the school's review and availability.</p></details>
+<details><summary>How can I speak to the admissions team?</summary><p>Call 0803 370 4087 or 0708 220 7103. You can also send your enquiry through the WhatsApp button above.</p></details>
+</div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><h3>Sparkling Brown School</h3><p>Exposing the Powerful Treasure in Every Child.</p></div><div><h4>Admissions</h4><p><a href="#admission-form">Admission Enquiry Form</a></p><p><a href="#faqs">Frequently Asked Questions</a></p></div><div><h4>Contact</h4><p>7 Oladogba Street, Ikosi, Ketu, Lagos.</p><p><a href="tel:+2348033704087">0803 370 4087</a></p><p><a href="tel:+2347082207103">0708 220 7103</a></p></div></div><div class="copyright">© 2026 Sparkling Brown School. Powered by ETHAN DIGITALS.</div></div></footer>
+<script>
+document.getElementById('admissionEnquiry').addEventListener('submit',function(event){
+ event.preventDefault();
+ const form=event.currentTarget;
+ if(!form.reportValidity()) return;
+ const data=new FormData(form);
+ const fields=[
+  ['Parent / Guardian',data.get('parent')],['Phone',data.get('phone')],['Email',data.get('email')||'Not provided'],
+  ["Child's Name",data.get('child')],["Child's Date of Birth",data.get('dob')||'Not provided'],
+  ['Class Applying For',data.get('class')],['Previous School',data.get('previous')||'Not provided'],
+  ['Preferred Start Term',data.get('term')||'Not specified'],['Additional Information',data.get('message')||'None']
+ ];
+ const message='NEW ADMISSION ENQUIRY - SPARKLING BROWN SCHOOL\n\n'+fields.map(([label,value])=>label+': '+value).join('\n')+'\n\nSent via the school website.';
+ const url='https://wa.me/2348033704087?text='+encodeURIComponent(message);
+ const opened=window.open(url,'_blank','noopener,noreferrer');
+ if(!opened){document.getElementById('formStatus').textContent='WhatsApp could not open automatically. Please allow pop-ups or open WhatsApp and send your enquiry to 0803 370 4087.';}
+});
+</script>
+</body></html>
